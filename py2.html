@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Онлайн тест з IT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="python-page">
+<nav>
+    <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="js.html">JS</a></li>
+        <li><a href="css.html">CSS</a></li>            
+        <li><a href="ht.html">HTML</a></li>
+        <li><a class="active" href="py.html">PYTHON</a></li>            
+    </ul>
+</nav>
+
+<div class="test-container">
+<h1>Онлайн тест з інформатики по темі PYTHON (Тест.2)</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<p>1. Яка функція використовується для введення даних?</p>
+<label><input type="radio" name="q1" value="1">input()</label>
+<label><input type="radio" name="q1" value="0">read()</label>
+<label><input type="radio" name="q1" value="0">prompt()</label>
+</div>
+
+<div class="question">
+<p>2. Як записати коментар в Python?</p>
+<label><input type="radio" name="q2" value="1"># коментар</label>
+<label><input type="radio" name="q2" value="0">// коментар</label>
+<label><input type="radio" name="q2" value="0">&lt;!-- коментар --&gt;</label>
+</div>
+
+<div class="question">
+<p>3. Який результат: <b>len("Python")</b>?</p>
+<label><input type="radio" name="q3" value="1">6</label>
+<label><input type="radio" name="q3" value="0">5</label>
+<label><input type="radio" name="q3" value="0">7</label>
+</div>
+
+<div class="question">
+<p>4. Який тип даних має значення <b>True</b>?</p>
+<label><input type="radio" name="q4" value="1">bool</label>
+<label><input type="radio" name="q4" value="0">int</label>
+<label><input type="radio" name="q4" value="0">str</label>
+</div>
+
+<div class="question">
+<p>5. Яка конструкція використовується для циклу?</p>
+<label><input type="radio" name="q5" value="1">for</label>
+<label><input type="radio" name="q5" value="0">repeat</label>
+<label><input type="radio" name="q5" value="0">foreach</label>
+</div>
+
+<button type="button" onclick="checkAnswers()">Перевірити</button>
+</form>
+
+<p id="result"></p>
+
+<div class="test-nav">
+    <a href="py.html" class="btn-nav">Previous</a>
+    <a href="index.html" class="btn-nav">Home</a>
+</div>
+
+</div>
+
+<script>
+function checkAnswers() {
+    const questions = document.querySelectorAll('.question');
+    let score = 0;
+
+    questions.forEach(q => {
+        q.classList.remove('correct', 'wrong');
+
+        const checked = q.querySelector('input[type="radio"]:checked');
+        if (!checked) return;
+
+        if (checked.value === "1") {
+            q.classList.add('correct');
+            score++;
+        } else {
+            q.classList.add('wrong');
+        }
+    });
+
+    document.getElementById('result').innerText =
+        `Ваш результат: ${score} з ${questions.length}`;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Онлайн тест з CSS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="css-page">
+
+<nav>
+    <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="js.html">JS</a></li>
+        <li><a class="active" href="css.html">CSS</a></li>            
+        <li><a href="ht.html">HTML</a></li>
+        <li><a href="py.html">PYTHON</a></li>     
+    </ul>
+</nav>
+
+<div class="test-container">
+<h1>Онлайн тест з інформатики на тему CSS (Тест 2)</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<p>1. Яка властивість змінює фон елемента?</p>
+<label><input type="radio" name="q1" value="1"> background-color</label>
+<label><input type="radio" name="q1" value="0"> color</label>
+<label><input type="radio" name="q1" value="0"> font-color</label>
+</div>
+
+<div class="question">
+<p>2. Яка одиниця є відносною?</p>
+<label><input type="radio" name="q2" value="1"> %</label>
+<label><input type="radio" name="q2" value="0"> px</label>
+<label><input type="radio" name="q2" value="0"> cm</label>
+</div>
+
+<div class="question">
+<p>3. Яка властивість задає відступ всередині елемента?</p>
+<label><input type="radio" name="q3" value="1"> padding</label>
+<label><input type="radio" name="q3" value="0"> margin</label>
+<label><input type="radio" name="q3" value="0"> border</label>
+</div>
+
+<div class="question">
+<p>4. Як зробити текст жирним?</p>
+<label><input type="radio" name="q4" value="1"> font-weight: bold</label>
+<label><input type="radio" name="q4" value="0"> text-style: bold</label>
+<label><input type="radio" name="q4" value="0"> font-style: fat</label>
+</div>
+
+<div class="question">
+<p>5. Яка властивість вирівнює текст по центру?</p>
+<label><input type="radio" name="q5" value="1"> text-align: center</label>
+<label><input type="radio" name="q5" value="0"> align-text: center</label>
+<label><input type="radio" name="q5" value="0"> center-text</label>
+</div>
+
+<button type="button" onclick="checkAnswers()">Перевірити</button>
+</form>
+
+<p id="result"></p>
+
+<nav>
+    <ul>
+        <li><a href="css.html">Previous</a></li>
+        <li><a href="index.html">Home</a></li>
+    </ul>
+</nav>
+
+</div>
+
+<script>
+function checkAnswers() {
+    const questions = document.querySelectorAll('.question');
+    let score = 0;
+
+    questions.forEach(q => {
+        q.classList.remove('correct', 'wrong');
+
+        const checked = q.querySelector('input[type="radio"]:checked');
+        if (!checked) return;
+
+        if (checked.value === "1") {
+            q.classList.add('correct');
+            score++;
+        } else {
+            q.classList.add('wrong');
+        }
+    });
+
+    document.getElementById('result').innerText =
+        `Ваш результат: ${score} з ${questions.length}`;
+}
+</script>
+
+</body>
+</html>
