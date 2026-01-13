@@ -1,23 +1,97 @@
+/* ================== ОСНОВА ================== */
 body {
+    margin: 0;
     font-family: "Segoe UI", Tahoma, sans-serif;
-    background: linear-gradient(180deg, #e6f4ff, #ffffff);
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://istudy.by/upload/editor/blog/64818aa18f7fb.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
 }
 
+/* ================== НАВІГАЦІЯ ================== */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 0;
+    margin: 0;
+}
+
+nav a {
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #ddd;
+}
+
+/* ================== КОНТЕЙНЕР ================== */
 .test-container {
-    width: 800px;
+    max-width: 900px;
     margin: 60px auto;
-    background: #ffffff;
-    padding: 24px;
-    border-radius: 16px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
+/* ================== ЗАГОЛОВКИ ================== */
 h1 {
     text-align: center;
-    color: #3c3c3c;
+    color: #333;
     margin-bottom: 20px;
 }
 
+h2 {
+    margin-top: 30px;
+    color: #222;
+}
+
+/* ================== СПИСКИ ================== */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* ================== КНОПКИ ТЕСТІВ ================== */
+.test-btn {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 8px;
+    color: white;
+    margin-right: 6px;
+}
+
+.test-btn.js {
+    background-color: #58cc02;
+}
+
+.test-btn.html {
+    background-color: #ff7a00;
+}
+
+.test-btn:hover {
+    opacity: 0.85;
+}
+
+/* ================== ПИТАННЯ ================== */
 .question {
     margin-bottom: 20px;
 }
@@ -45,10 +119,33 @@ input[type="radio"] {
     margin-right: 8px;
 }
 
+/* ================== РЕЗУЛЬТАТ ================== */
+.question.correct {
+    background: #e6f9e6;
+    border: 2px solid #58cc02;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.question.wrong {
+    background: #ffecec;
+    border: 2px solid #ff4b4b;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+#result {
+    margin-top: 18px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ================== КНОПКА ================== */
 button {
     width: 100%;
     padding: 14px;
-    background: #58cc02; /* Duolingo green */
+    background: #58cc02;
     color: white;
     border: none;
     border-radius: 16px;
@@ -68,209 +165,57 @@ button:active {
     transform: translateY(4px);
 }
 
-#result {
-    margin-top: 18px;
-    font-weight: bold;
-    text-align: center;
-    font-size: 18px;
-    color: #333;
-}
-
-nav ul{
-   list-style: none; 
-   display: flex;
-   gap: 10px;
-   justify-content: center;
-   padding: 0;
-}
-
-nav li {
- margin: 0;
- padding: 0;
-}
-
-nav a {
-    text-decoration: none;
-    font-weight: 550;
-    margin: 0 12px;
-    transition: 0.3s;
-}
-
-nav a:hover, .active {
-    background-color: #bbb;
-}
-
-nav a.active {
-    border-bottom: 2px solid white;
-}
-
-
-.question.correct {
-    background: #e6f9e6;
-    border: 2px solid #58cc02;
-    border-radius: 12px;
-    padding: 12px;
-}
-
-.question.wrong {
-    background: #ffecec;
-    border: 2px solid #ff4b4b;
-    border-radius: 12px;
-    padding: 12px;
-}
-
-
-.tests-list {
-    list-style: none;
-    padding: 0;
-}
-
-.tests-list li {
-    margin: 14px 0;
-    font-size: 16px;
-}
-
-/* кнопка всередині тексту */
-.text-btn {
-    text-decoration: none;
-    font-weight: bold;
-    padding: 6px 12px;
-    border-radius: 10px;
-    color: white;
-    margin-right: 6px;
-    display: inline-block;
-}
-
-/* JS */
-.js-btn {
-    background: #58cc02;
-}
-
-/* HTML */
-.html-btn {
-    background: #ff7a00;
-}
-
-/* hover */
-.text-btn:hover {
-    opacity: 0.85;
-}
-
-.tests-links {
-    list-style: disc;
-    padding-left: 20px;
-}
-
-.tests-links li {
-    margin: 12px 0;
-    font-size: 16px;
-}
-
-/* загальний стиль кнопок */
-.test-btn {
-    text-decoration: none;
-    font-weight: bold;
-    padding: 4px 10px;
-    border-radius: 8px;
-    color: white;
-    margin-right: 6px;
-}
-
-/* JavaScript */
-.test-btn.js {
-    background-color: #58cc02;
-}
-
-/* HTML */
-.test-btn.html {
-    background-color: #ff7a00;
-}
-
-.test-btn:hover {
-    opacity: 0.85;
-}
-
-.tech {
-    font-weight: bold;
-    text-decoration: underline;
-}
-
-.home-image img {
-    width: 100%;
-    max-width: 0px;
-    display: block;
-    margin: 40px auto;
-    border-radius: 16px;
-}
-
-body {
-    margin: 0;
-    font-family: "Segoe UI", Tahoma, sans-serif;
-
-    background-image: url("https://istudy.by/upload/editor/blog/64818aa18f7fb.jpeg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
-}
-
-nav a {
-    background: white;
-    color: black;
-    border: 0px solid rgb(255, 255, 255);
-
-    text-decoration: none;
-    font-weight: 600;
-    padding: 6px 14px;
-    border-radius: 10px;
-    margin: 0 6px;
-
-    display: inline-block;
-}
-
-
-.js-page {
-    background-image: url("https://thumbs.dreamstime.com/b/%D1%84%D0%BE%D0%BD-%D0%B4%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BE%D0%B4%D0%B0-%D0%B0%D0%B1%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D0%BE%D0%B9-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8-p-javascript-%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8-%D0%B2-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D1%83-269117963.jpg");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-}
-
-.html-page {
-    background-image: url("https://w0.peakpx.com/wallpaper/492/652/HD-wallpaper-lines-of-html-codes.jpg");
-    background-size: cover;
-}
-
-
-.python-page {
-    background-image: url("https://miro.medium.com/v2/resize:fit:1400/0*2tEZwLh2ujC2ZkWq");
-    background-size: cover;
-}
-
-
-.css-page {
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ9ufB18qbic1ZeETZizK3Ku9pPZ9YqihZjA&s");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-}
-
-.test-nav {
+/* ================== РІВНІ СКЛАДНОСТІ ================== */
+.difficulty {
+    position: fixed;
+    top: 20px;
+    right: 30px;
     display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
+    gap: 12px;
+    z-index: 1000;
 }
 
-.test-nav a {
-    padding: 5px 20px;
+.difficulty a {
+    padding: 8px 18px;
+    border-radius: 14px;
     background: white;
     color: black;
     border: 2px solid black;
-    border-radius: 12px;
-    text-decoration: none;
     font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
 }
 
-.test-nav a:hover {
-    background: #f0f0f0;
+.difficulty a:hover {
+    background: black;
+    color: white;
+}
+
+.diff-btn.easy { border-color: #2ecc71; }
+.diff-btn.medium { border-color: #f1c40f; }
+.diff-btn.hard { border-color: #e74c3c; }
+
+/* ================== ФОНИ СТОРІНОК ================== */
+.js-page {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://thumbs.dreamstime.com/b/%D1%84%D0%BE%D0%BD-%D0%B4%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BE%D0%B4%D0%B0-%D0%B0%D0%B1%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D0%BE%D0%B9-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8-p-javascript-%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8-%D0%B2-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D1%83-269117963.jpg");
+}
+
+.html-page {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://w0.peakpx.com/wallpaper/492/652/HD-wallpaper-lines-of-html-codes.jpg");
+}
+
+.css-page {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ9ufB18qbic1ZeETZizK3Ku9pPZ9YqihZjA&s");
+}
+
+.python-page {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://miro.medium.com/v2/resize:fit:1400/0*2tEZwLh2ujC2ZkWq");
 }

@@ -5,57 +5,57 @@
 <title>Онлайн тест з CSS</title>
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body class="css-page">
 
 <nav>
     <ul>
-            <li><a  href = "./index.html">Home</a></li>
-            <li><a  href = "js.html">JS</a></li>
-            <li><a  class="active" href = "css.html">CSS</a></li>            
-            <li><a  href = "ht.html">HTML</a></li>
-            <li><a  href = "py.html">PYTHON</a></li>     
-
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="js.html">JS</a></li>
+        <li><a class="active" href="css.html">CSS</a></li>            
+        <li><a href="ht.html">HTML</a></li>
+        <li><a href="py.html">PYTHON</a></li>     
     </ul>
 </nav>
 
 <div class="test-container">
-<h1>Онлайн тест з інформатики на тему CSS</h1>
+<h1>Онлайн тест з інформатики на тему CSS (Easy)</h1>
 
 <form id="quizForm">
 
 <div class="question">
-<p>1. Для чого використовується CSS?</p>
-<label><input type="radio" name="q1" value="1"> Для стилізації веб-сторінок</label>
-<label><input type="radio" name="q1" value="0"> Для логіки сайту</label>
-<label><input type="radio" name="q1" value="0"> Для роботи з базами даних</label>
+<p>1. Що означає CSS?</p>
+<label><input type="radio" name="q1" value="1"> Cascading Style Sheets</label>
+<label><input type="radio" name="q1" value="0"> Computer Style System</label>
+<label><input type="radio" name="q1" value="0"> Creative Site Script</label>
 </div>
 
 <div class="question">
-<p>2. Як підключити CSS до HTML?</p>
-<label><input type="radio" name="q2" value="0"> &lt;script src="style.css"&gt;</label>
-<label><input type="radio" name="q2" value="1"> &lt;link rel="stylesheet" href="style.css"&gt;</label>
-<label><input type="radio" name="q2" value="0"> &lt;css&gt;style.css&lt;/css&gt;</label>
+<p>2. Для чого використовується CSS?</p>
+<label><input type="radio" name="q2" value="1"> Для оформлення сторінки</label>
+<label><input type="radio" name="q2" value="0"> Для створення баз даних</label>
+<label><input type="radio" name="q2" value="0"> Для програмування логіки</label>
 </div>
 
 <div class="question">
-<p>3. Який селектор вибирає елемент за класом?</p>
-<label><input type="radio" name="q3" value="1"> .box</label>
-<label><input type="radio" name="q3" value="0"> #box</label>
-<label><input type="radio" name="q3" value="0"> box</label>
+<p>3. Який символ використовується для класу в CSS?</p>
+<label><input type="radio" name="q3" value="1"> .</label>
+<label><input type="radio" name="q3" value="0"> #</label>
+<label><input type="radio" name="q3" value="0"> *</label>
 </div>
 
 <div class="question">
-<p>4. Яка властивість змінює колір тексту?</p>
-<label><input type="radio" name="q4" value="1"> color</label>
-<label><input type="radio" name="q4" value="0"> background</label>
-<label><input type="radio" name="q4" value="0"> font-style</label>
+<p>4. Яка властивість змінює колір фону?</p>
+<label><input type="radio" name="q4" value="1"> background-color</label>
+<label><input type="radio" name="q4" value="0"> text-color</label>
+<label><input type="radio" name="q4" value="0"> color-text</label>
 </div>
 
 <div class="question">
-<p>5. Як зробити заокруглені кути?</p>
-<label><input type="radio" name="q5" value="1"> border-radius</label>
-<label><input type="radio" name="q5" value="0"> corner-radius</label>
-<label><input type="radio" name="q5" value="0"> round</label>
+<p>5. Яке значення робить текст жирним?</p>
+<label><input type="radio" name="q5" value="1"> font-weight: bold</label>
+<label><input type="radio" name="q5" value="0"> font-style: bold</label>
+<label><input type="radio" name="q5" value="0"> text-bold: true</label>
 </div>
 
 <button type="button" onclick="checkAnswers()">Перевірити</button>
@@ -65,13 +65,16 @@
 
 <div class="test-nav">
     <a href="index.html" class="btn-nav">Previous</a>
-    <a href="css2.html" class="btn-nav">Next</a>
+    <a href="css2.html" class="btn-nav">Next level</a>
 </div>
 
+<div class="difficulty">
+    <a href="css.html" class="diff-btn easy">Easy</a>
+    <a href="css2.html" class="diff-btn medium">Medium</a>
+    <a href="css3.html" class="diff-btn hard">Hard</a>
+</div>
 
 </div>
-</div>
-
 
 <script>
 function checkAnswers() {

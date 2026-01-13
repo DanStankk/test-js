@@ -19,57 +19,60 @@
 </nav>
 
 <div class="test-container">
-<h1>Онлайн тест з інформатики на тему CSS (Тест 2)</h1>
+<h1>Онлайн тест з інформатики на тему CSS (Medium)</h1>
 
 <form id="quizForm">
 
 <div class="question">
-<p>1. Яка властивість змінює фон елемента?</p>
+<p>1. Яка CSS-властивість відповідає за фоновий колір елемента?</p>
 <label><input type="radio" name="q1" value="1"> background-color</label>
 <label><input type="radio" name="q1" value="0"> color</label>
-<label><input type="radio" name="q1" value="0"> font-color</label>
+<label><input type="radio" name="q1" value="0"> bg-color</label>
 </div>
 
 <div class="question">
-<p>2. Яка одиниця є відносною?</p>
-<label><input type="radio" name="q2" value="1"> %</label>
+<p>2. Яка одиниця виміру змінюється залежно від ширини вікна браузера?</p>
+<label><input type="radio" name="q2" value="1"> vw</label>
 <label><input type="radio" name="q2" value="0"> px</label>
-<label><input type="radio" name="q2" value="0"> cm</label>
+<label><input type="radio" name="q2" value="0"> pt</label>
 </div>
 
 <div class="question">
-<p>3. Яка властивість задає відступ всередині елемента?</p>
-<label><input type="radio" name="q3" value="1"> padding</label>
-<label><input type="radio" name="q3" value="0"> margin</label>
+<p>3. Яка властивість задає відстань МІЖ елементами?</p>
+<label><input type="radio" name="q3" value="1"> margin</label>
+<label><input type="radio" name="q3" value="0"> padding</label>
 <label><input type="radio" name="q3" value="0"> border</label>
 </div>
 
 <div class="question">
-<p>4. Як зробити текст жирним?</p>
-<label><input type="radio" name="q4" value="1"> font-weight: bold</label>
-<label><input type="radio" name="q4" value="0"> text-style: bold</label>
-<label><input type="radio" name="q4" value="0"> font-style: fat</label>
+<p>4. Яке значення <code>position</code> дозволяє використовувати top/left?</p>
+<label><input type="radio" name="q4" value="1"> relative</label>
+<label><input type="radio" name="q4" value="0"> static</label>
+<label><input type="radio" name="q4" value="0"> inherit</label>
 </div>
 
 <div class="question">
-<p>5. Яка властивість вирівнює текст по центру?</p>
-<label><input type="radio" name="q5" value="1"> text-align: center</label>
-<label><input type="radio" name="q5" value="0"> align-text: center</label>
-<label><input type="radio" name="q5" value="0"> center-text</label>
+<p>5. Яка властивість керує швидкістю CSS-анімації?</p>
+<label><input type="radio" name="q5" value="1"> animation-duration</label>
+<label><input type="radio" name="q5" value="0"> animation-speed</label>
+<label><input type="radio" name="q5" value="0"> animation-time</label>
 </div>
+
 
 <button type="button" onclick="checkAnswers()">Перевірити</button>
 </form>
 
 <p id="result"></p>
 
-<nav>
-    <ul>
-        <li><a href="css.html">Previous</a></li>
-        <li><a href="index.html">Home</a></li>
-    </ul>
-</nav>
-
+<div class="test-nav">
+    <a href="index.html" class="btn-nav">Previous</a>
+    <a href="css3.html" class="btn-nav">Next level</a>
+</div>
+<div class="difficulty">
+    <a href="css.html" class="diff-btn easy">Easy</a>
+    <a href="css2.html" class="diff-btn medium">Medium</a>
+    <a href="css3.html" class="diff-btn hard">Hard</a>
+</div>
 </div>
 
 <script>

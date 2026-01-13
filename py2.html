@@ -18,44 +18,45 @@
 </nav>
 
 <div class="test-container">
-<h1>Онлайн тест з інформатики по темі PYTHON (Тест.2)</h1>
+<h1>Онлайн тест з інформатики по темі PYTHON (Medium)</h1>
 
 <form id="quizForm">
 
 <div class="question">
-<p>1. Яка функція використовується для введення даних?</p>
-<label><input type="radio" name="q1" value="1">input()</label>
-<label><input type="radio" name="q1" value="0">read()</label>
-<label><input type="radio" name="q1" value="0">prompt()</label>
+<p>1. Яка функція зчитує дані з клавіатури та повертає рядок?</p>
+<label><input type="radio" name="q1" value="1"> input()</label>
+<label><input type="radio" name="q1" value="0"> read()</label>
+<label><input type="radio" name="q1" value="0"> scan()</label>
 </div>
 
 <div class="question">
-<p>2. Як записати коментар в Python?</p>
-<label><input type="radio" name="q2" value="1"># коментар</label>
-<label><input type="radio" name="q2" value="0">// коментар</label>
-<label><input type="radio" name="q2" value="0">&lt;!-- коментар --&gt;</label>
+<p>2. Що виведе код?<br><b>print(type(5))</b></p>
+<label><input type="radio" name="q2" value="1"> &lt;class 'int'&gt;</label>
+<label><input type="radio" name="q2" value="0"> number</label>
+<label><input type="radio" name="q2" value="0"> integer</label>
 </div>
 
 <div class="question">
-<p>3. Який результат: <b>len("Python")</b>?</p>
-<label><input type="radio" name="q3" value="1">6</label>
+<p>3. Який результат виконання?<br><b>len([1, 2, 3, 4])</b></p>
+<label><input type="radio" name="q3" value="1">4</label>
+<label><input type="radio" name="q3" value="0">3</label>
 <label><input type="radio" name="q3" value="0">5</label>
-<label><input type="radio" name="q3" value="0">7</label>
 </div>
 
 <div class="question">
-<p>4. Який тип даних має значення <b>True</b>?</p>
-<label><input type="radio" name="q4" value="1">bool</label>
-<label><input type="radio" name="q4" value="0">int</label>
-<label><input type="radio" name="q4" value="0">str</label>
+<p>4. Який оператор використовується для перевірки рівності?</p>
+<label><input type="radio" name="q4" value="1"> ==</label>
+<label><input type="radio" name="q4" value="0"> =</label>
+<label><input type="radio" name="q4" value="0"> ===</label>
 </div>
 
 <div class="question">
-<p>5. Яка конструкція використовується для циклу?</p>
-<label><input type="radio" name="q5" value="1">for</label>
-<label><input type="radio" name="q5" value="0">repeat</label>
-<label><input type="radio" name="q5" value="0">foreach</label>
+<p>5. Який цикл виконається фіксовану кількість разів?</p>
+<label><input type="radio" name="q5" value="1"> for</label>
+<label><input type="radio" name="q5" value="0"> while True</label>
+<label><input type="radio" name="q5" value="0"> if</label>
 </div>
+
 
 <button type="button" onclick="checkAnswers()">Перевірити</button>
 </form>
@@ -64,9 +65,13 @@
 
 <div class="test-nav">
     <a href="py.html" class="btn-nav">Previous</a>
-    <a href="index.html" class="btn-nav">Home</a>
+    <a href="index.html" class="btn-nav">Next level</a>
 </div>
-
+<div class="difficulty">
+    <a href="py.html" class="diff-btn easy">Easy</a>
+    <a href="py2.html" class="diff-btn medium">Medium</a>
+    <a href="py3.html" class="diff-btn hard">Hard</a>
+</div>
 </div>
 
 <script>

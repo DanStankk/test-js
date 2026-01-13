@@ -12,13 +12,12 @@
             <li><a  href = "js.html">JS</a></li>
             <li><a  href = "css.html">CSS</a></li>            
             <li><a  href = "ht.html">HTML</a></li>
-            <li><a  class="active" href = "py.html">PYTHON</a></li>            
-            <li><a  class="active" href = "py.html">java</a></li>            
+            <li><a  class="active" href = "py.html">PYTHON</a></li>                      
         </ul>
     </nav>
 
 <div class="test-container">
-<h1>Онлайн тест з інформатики по теми PYTHON</h1>
+<h1>Онлайн тест з інформатики по теми PYTHON  (Easy)</h1>
 <form id="quizForm">
 <div class="question">
 <p>1.Яка мова програмування Python?</p>
@@ -57,7 +56,41 @@
 <label><input type="radio" name="q5" value="1">str</label>
 <label><input type="radio" name="q5" value="0">int</label>
 <label><input type="radio" name="q5" value="0"> bool</label>
+</div><div class="question">
+<p>1. Python — це…</p>
+<label><input type="radio" name="q1" value="1"> Мова програмування</label>
+<label><input type="radio" name="q1" value="0"> Браузер</label>
+<label><input type="radio" name="q1" value="0"> Операційна система</label>
 </div>
+
+<div class="question">
+<p>2. Як вивести слово Hello у Python?</p>
+<label><input type="radio" name="q2" value="1"> print("Hello")</label>
+<label><input type="radio" name="q2" value="0"> echo("Hello")</label>
+<label><input type="radio" name="q2" value="0"> alert("Hello")</label>
+</div>
+
+<div class="question">
+<p>3. Яке розширення має файл Python?</p>
+<label><input type="radio" name="q3" value="1"> .py</label>
+<label><input type="radio" name="q3" value="0"> .js</label>
+<label><input type="radio" name="q3" value="0"> .html</label>
+</div>
+
+<div class="question">
+<p>4. Як правильно створити змінну?</p>
+<label><input type="radio" name="q4" value="1"> x = 10</label>
+<label><input type="radio" name="q4" value="0"> let x = 10</label>
+<label><input type="radio" name="q4" value="0"> int x = 10</label>
+</div>
+
+<div class="question">
+<p>5. Який тип даних зберігає текст?</p>
+<label><input type="radio" name="q5" value="1"> str</label>
+<label><input type="radio" name="q5" value="0"> int</label>
+<label><input type="radio" name="q5" value="0"> float</label>
+</div>
+
 
 <body class="python-page">
 
@@ -68,9 +101,13 @@
 
 <div class="test-nav">
     <a href="index.html" class="btn-nav">Previous</a>
-    <a href="py2.html" class="btn-nav">Next</a>
+    <a href="py2.html" class="btn-nav">Next level</a>
 </div>
-
+<div class="difficulty">
+    <a href="py.html" class="diff-btn easy">Easy</a>
+    <a href="py2.html" class="diff-btn medium">Medium</a>
+    <a href="py3.html" class="diff-btn hard">Hard</a>
+</div>
 </div>
 <script>
 function checkAnswers() {

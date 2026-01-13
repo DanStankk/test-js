@@ -18,44 +18,45 @@
 </nav>
 
 <div class="test-container">
-<h1>Онлайн тест з інформатики по темі JavaScript (Тест.2)</h1>
+<h1>Онлайн тест з інформатики по темі JavaScript (Medium)</h1>
 
 <form id="quizForm">
 
 <div class="question">
-<p>1. Яка функція виводить інформацію в консоль?</p>
-<label><input type="radio" name="q1" value="1">console.log()</label>
-<label><input type="radio" name="q1" value="0">alert()</label>
-<label><input type="radio" name="q1" value="0">print()</label>
+<p>1. Який метод дозволяє знайти перший елемент за CSS-селектором?</p>
+<label><input type="radio" name="q1" value="1"> document.querySelector()</label>
+<label><input type="radio" name="q1" value="0"> document.getElement()</label>
+<label><input type="radio" name="q1" value="0"> document.select()</label>
 </div>
 
 <div class="question">
-<p>2. Який тип даних має значення <b>true</b>?</p>
-<label><input type="radio" name="q2" value="1">boolean</label>
-<label><input type="radio" name="q2" value="0">string</label>
-<label><input type="radio" name="q2" value="0">number</label>
+<p>2. Який результат має вираз: <code>typeof 5</code>?</p>
+<label><input type="radio" name="q2" value="1"> "number"</label>
+<label><input type="radio" name="q2" value="0"> "int"</label>
+<label><input type="radio" name="q2" value="0"> "numeric"</label>
 </div>
 
 <div class="question">
-<p>3. Як правильно створити масив?</p>
-<label><input type="radio" name="q3" value="1">let arr = []</label>
-<label><input type="radio" name="q3" value="0">let arr = {}</label>
-<label><input type="radio" name="q3" value="0">let arr = ()</label>
+<p>3. Який оператор порівнює значення і тип?</p>
+<label><input type="radio" name="q3" value="1"> ===</label>
+<label><input type="radio" name="q3" value="0"> ==</label>
+<label><input type="radio" name="q3" value="0"> =</label>
 </div>
 
 <div class="question">
-<p>4. Який цикл виконується, поки умова істинна?</p>
-<label><input type="radio" name="q4" value="1">while</label>
-<label><input type="radio" name="q4" value="0">forEach</label>
-<label><input type="radio" name="q4" value="0">switch</label>
+<p>4. Як правильно записати стрілкову функцію?</p>
+<label><input type="radio" name="q4" value="1"> () => { }</label>
+<label><input type="radio" name="q4" value="0"> function => ()</label>
+<label><input type="radio" name="q4" value="0"> => function()</label>
 </div>
 
 <div class="question">
-<p>5. Як додати клас елементу?</p>
-<label><input type="radio" name="q5" value="1">element.classList.add()</label>
-<label><input type="radio" name="q5" value="0">element.addClass()</label>
-<label><input type="radio" name="q5" value="0">element.class()</label>
+<p>5. Який метод масиву додає елемент в кінець?</p>
+<label><input type="radio" name="q5" value="1"> push()</label>
+<label><input type="radio" name="q5" value="0"> add()</label>
+<label><input type="radio" name="q5" value="0"> insert()</label>
 </div>
+
 
 <button type="button" onclick="checkAnswers()">Перевірити</button>
 </form>
@@ -64,10 +65,14 @@
 
 <div class="test-nav">
     <a href="js.html" class="btn-nav">Previous</a>
-    <a href="index.html" class="btn-nav">Home</a>
+    <a href="index.html" class="btn-nav">Next level</a>
 </div>
 
-
+<div class="difficulty">
+    <a href="js.html" class="diff-btn easy">Easy</a>
+    <a href="js2.html" class="diff-btn medium">Medium</a>
+    <a href="js3.html" class="diff-btn hard">Hard</a>
+</div>
 
 </div>
 

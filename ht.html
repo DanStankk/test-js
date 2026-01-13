@@ -17,39 +17,43 @@
         </ul>
     </nav>
 <div class="test-container">
-<h1>Онлайн тест з інформатики по темі HTML</h1>
+<h1>Онлайн тест з інформатики по темі HTML (Easy)</h1>
 <form id="quizForm">
 <div class="question">
-<p>1. Як розшифоровується HTML?</p>
-
-
-<label><input type="radio" name="q1" value="0"> Hyper Tool Markup Language</label>
+<p>1. Що означає HTML?</p>
 <label><input type="radio" name="q1" value="1"> Hyper Text Markup Language</label>
 <label><input type="radio" name="q1" value="0"> High Text Machine Language</label>
+<label><input type="radio" name="q1" value="0"> Hyper Tool Markup Language</label>
 </div>
-
 
 <div class="question">
 <p>2. Для чого використовується HTML?</p>
+<label><input type="radio" name="q2" value="1"> Для створення веб-сторінок</label>
 <label><input type="radio" name="q2" value="0"> Для стилізації сторінки</label>
-<label><input type="radio" name="q2" value="1"> структурування та розмітки контенту веб-сторінок</label>
 <label><input type="radio" name="q2" value="0"> Для роботи з сервером</label>
 </div>
 
-
 <div class="question">
-<p>3. Яка мова сама основна?</p>
-<label><input type="radio" name="q3" value="0"> JavaScript</label>
-<label><input type="radio" name="q3" value="0"> Python</label>
-<label><input type="radio" name="q3" value="1"> HTML</label>
+<p>3. Який тег використовується для абзацу?</p>
+<label><input type="radio" name="q3" value="1"> &lt;p&gt;</label>
+<label><input type="radio" name="q3" value="0"> &lt;div&gt;</label>
+<label><input type="radio" name="q3" value="0"> &lt;span&gt;</label>
 </div>
 
 <div class="question">
-<p>4. Що спрацює якщо на початку кода поставити знак ! у index.html</p>
-<label><input type="radio" name="q4" value="1"> Спрацює автодоповнення або сніпет</label>
-<label><input type="radio" name="q4" value="0"> Щось</label>
-<label><input type="radio" name="q4" value="0"> Будуть якісь нові функції</label>
+<p>4. Який тег створює заголовок найбільшого розміру?</p>
+<label><input type="radio" name="q4" value="1"> &lt;h1&gt;</label>
+<label><input type="radio" name="q4" value="0"> &lt;head&gt;</label>
+<label><input type="radio" name="q4" value="0"> &lt;title&gt;</label>
 </div>
+
+<div class="question">
+<p>5. Який тег використовується для створення посилання?</p>
+<label><input type="radio" name="q5" value="1"> &lt;a&gt;</label>
+<label><input type="radio" name="q5" value="0"> &lt;link&gt;</label>
+<label><input type="radio" name="q5" value="0"> &lt;href&gt;</label>
+</div>
+
 
 <button type="button" onclick="checkAnswers()">Перевірити</button>
 </form>
@@ -57,12 +61,17 @@
 
 <div class="test-nav">
     <a href="index.html" class="btn-nav">Previous</a>
-    <a href="ht2.html" class="btn-nav">Next</a>
+    <a href="ht2.html" class="btn-nav">Next level</a>
+</div>
+</div>
 </div>
 
+<div class="difficulty">
+    <a href="ht.html" class="diff-btn easy">Easy</a>
+    <a href="ht2.html" class="diff-btn medium">Medium</a>
+    <a href="ht3.html" class="diff-btn hard">Hard</a>
 </div>
 
-</div>
 <script>
 function checkAnswers() {
     const questions = document.querySelectorAll('.question');
